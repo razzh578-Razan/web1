@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cultural Day Project</title>
+
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f6f9ff;
+            margin: 0;
+            padding: 20px;
+            transition: background-color 1s ease;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            text-align: center;
+            max-width: 850px;
+            margin: auto;
+            font-size: 16px;
+            color: #555;
+        }
+
+        .container {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .country-card {
+            background-color: white;
+            width: 260px;
+            padding: 20px;
+            border-radius: 18px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+            text-align: center;
+        }
+
+        .flag-img {
+            width: 90px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #34495e;
+            margin-bottom: 8px;
+        }
+
+        .info {
+            font-size: 14.5px;
+            color: #555;
+            text-align: left;
+        }
+
+        .info span {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 12px 26px;
+            font-size: 16px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            background-color: #6c9cff;
+            color: white;
+        }
+
+        button:hover {
+            background-color: #547fe6;
+        }
+
+        #fact {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 20px;
+            font-size: 18px;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🌍 Cultural Day Celebration</h1>
+    <p class="subtitle">Many Countries • One Community</p>
+
+    <p class="description">
+        Check this out Mr.Mirza. This website is the first Website I made using HTML, Css, and Java script Hahhah.
+    </p>
+
+    <div class="container">
+
+        <!-- Saudi Arabia -->
+        <div class="country-card">
+            <img class="flag-img" src="https://flagcdn.com/w160/sa.png" alt="Saudi Arabia Flag">
+            <h2>Saudi Arabia</h2>
+            <p class="info">
+                <span>Special Info:</span> Known for hospitality, Islamic heritage, and traditional clothing.<br><br>
+                <span>Traditional Food:</span> Kabsa – a rice dish with meat and spices.
+            </p>
+        </div>
+
+        <!-- South Korea -->
+        <div class="country-card">
+            <img class="flag-img" src="https://flagcdn.com/w160/kr.png" alt="South Korea Flag">
+            <h2>South Korea</h2>
+            <p class="info">
+                <span>Special Info:</span> Famous for respect for elders, technology, and K-pop culture.<br><br>
+                <span>Traditional Food:</span> Kimchi – spicy fermented vegetables.
+            </p>
+        </div>
+
+        <!-- India -->
+        <div class="country-card">
+            <img class="flag-img" src="https://flagcdn.com/w160/in.png" alt="India Flag">
+            <h2>India</h2>
+            <p class="info">
+                <span>Special Info:</span> Rich in languages, festivals, and colorful traditions.<br><br>
+                <span>Traditional Food:</span> Curry – made with spices, vegetables, or meat.
+            </p>
+        </div>
+
+        <!-- Jordan -->
+        <div class="country-card">
+            <img class="flag-img" src="https://flagcdn.com/w160/jo.png" alt="Jordan Flag">
+            <h2>Jordan</h2>
+            <p class="info">
+                <span>Special Info:</span> Home of Petra and known for generosity and traditions.<br><br>
+                <span>Traditional Food:</span> Mansaf – rice with lamb and yogurt sauce.
+            </p>
+        </div>
+
+        <!-- Pakistan -->
+        <div class="country-card">
+            <img class="flag-img" src="https://flagcdn.com/w160/pk.png" alt="Pakistan Flag">
+            <h2>Pakistan</h2>
+            <p class="info">
+                <span>Special Info:</span> Known for strong family values and cultural diversity.<br><br>
+                <span>Traditional Food:</span> Biryani – spicy rice with meat.
+            </p>
+        </div>
+
+        <!-- Japan -->
+        <div class="country-card">
+            <img class="flag-img" src="https://flagcdn.com/w160/jp.png" alt="Japan Flag">
+            <h2>Japan</h2>
+            <p class="info">
+                <span>Special Info:</span> Known for discipline, respect, and advanced technology.<br><br>
+                <span>Traditional Food:</span> Sushi – rice with fish or vegetables.
+            </p>
+        </div>
+
+        <!-- France -->
+        <div class="country-card">
+            <img class="flag-img" src="https://flagcdn.com/w160/fr.png" alt="France Flag">
+            <h2>France</h2>
+            <p class="info">
+                <span>Special Info:</span> Famous for art, fashion, and historical landmarks.<br><br>
+                <span>Traditional Food:</span> Croissant – a buttery pastry.
+            </p>
+        </div>
+
+    </div>
+
+    <button onclick="changeTheme()">🎨 Change Page Colors</button>
+    <button onclick="showFact()">🌍 Cultural Day Message</button>
+
+    <div id="fact"></div>
+
+    <script>
+        const pastelRainbow = [
+            "#fde2e4",
+            "#fff1c1",
+            "#fef9c7",
+            "#e6f4ea",
+            "#e3f2fd",
+            "#ede7f6",
+            "#f3e5f5"
+        ];
+
+        let colorIndex = 0;
+
+        function changeTheme() {
+            document.body.style.backgroundColor = pastelRainbow[colorIndex];
+            colorIndex = (colorIndex + 1) % pastelRainbow.length;
+        }
+
+        function showFact() {
+            const facts = [
+                "🌍 Learning about cultures builds respect.",
+                "🍽 Traditional food reflects history.",
+                "🤝 Different cultures make us stronger together.",
+                "🎉 Cultural Day celebrates unity.",
+                "🌈 Diversity is our strength."
+            ];
+
+            document.getElementById("fact").innerText =
+                facts[Math.floor(Math.random() * facts.length)];
+        }
+    </script>
+
+</body>
+</html>
